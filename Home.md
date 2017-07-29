@@ -37,7 +37,13 @@ It is a project by *the Apache&reg; Software Foundation*. "An open source implem
 
 Tomcat是Apache&reg;基金会的项目。是“An open source implementation of the Java Servlet, JavaServer Pages, Java Expression Language and Java WebSocket technologies”（一个关于Java Servlet、JSP、JEXL、Java WebSocket技术的开源实现）。建议下载一个.zip(Windows)或一个.tar.gz(Linux)，解压以后即可使用。
 
-3. Net. / 网络。
+3. Database, e.g. MySQL. / 数据库，如MySQL.
+
+MySQL is a DBMS of Oracle. The Community edition is under GPL license. 
+
+MySQL是Oracle旗下的数据库管理系统，其社区版是在GPL协议下的。
+
+4. Net. / 网络。
 
 If you are offline, you can only connect and communicate with yourself, and that sounds as if u r mad. If you want to communicate with others, you are supposed to own an IP address to access. It is not restricted to a public IP, a private one in a LAN is also ok, if you share one. 
 
