@@ -1,0 +1,59 @@
+# Web app basics
+# 网页应用基础知识
+
+---
+
+## Composition of a web page / 网页的构成
+
+All pages you see are composed with three parts. HTML+JS+CSS.
+
+你能看到的所有页面都由三部分构成。HTML、JS、CSS。
+
++ HTML, short for Hyper-Text Marking Language, is the standard marking language on web. It makes up all the static contents of a page. / HTML，即超文本标记语言，是网页使用的标准的标记语言，构成了页面的静态部分。
++ JS, short for javascript, is a light script language. It makes up all the dynamic and interactive contents. / JS，即JavaScript，是轻量级脚本语言，构成网页的动态部分。
++ CSS, short for cascading style sheet, describe the style. / CSS，即层叠样式表，描述的是样式。
+
+## URL & HTTP Protocol / URL及HTTP协议
+
+URL, short for Uniform/Universal Resource Locator, as the name suggests, is a string to locate a resouce. 
+An absolute URL is always has a form of `protocol://host:port/path`, in which:
++ `protocol` is a protocol, implies the means and/or method to get the resource. 
++ `host` is where to get the resource, always a domain name or IP address. Specially, `localhost` (and also `127.0.0.1` for ipv4, and `::1` for ipv6) is preserved to refer to the device itself.
++ `port` is a specific port. For an online device with many online apps, to avoid they mixing their data, every data package will be send with a special number, from 1 to 65535, (called port number), and the data package will be only sent to the app which has declared to receive package with that number, (called the app listens the port xxx). `port` is always omitted because the `protocol` always provides a default port number. For exmaple, the port number of "http://" default to be 80, and "ftp://" 21, etc.
++ `path` is the path sent to the host to require the resource.
+
+URL，即统一资源定位符，顾名思义，用来定位资源。
+绝对URL通常具有`protocol://host:port/path`的形式，其中：
++ `protocol`是协议名称，指的是使用什么协议获取资源。
++ `host`是主机，通常是域名或ip地址。特别地，`localhost`(ipv4的`127.0.0.1`，ipv6的`::1`)一词被保留用于访问设备自身。
++ `port`是指定的端口号。如果一个设备上有很多联网的应用，为了避免分不清发来的数据是谁的，数据包会带着一个特定的数字，从1到65535不等，称为端口号，然后数据包会被发送给声明要接收带有那个数字的数据包的程序，称为程序监听某个端口。端口号经常被省略因为协议通常有默认的端口号，比如HTTP协议是80，FTP协议是21，等等。
++ `path`是发送给主机的获得资源所要的路径。
+
+When using the get method, sometimes a string like `?arg1=val1&arg2=val2` is appended, which means to request with two parameters, one named arg1 with value val1 and another arg2 val2.
+
+当使用get方法时，有时URL后面还会接一个形如`?arg1=val1&arg2=val2`的字符串，这表示请求时带参数，一个名为arg1值为val1，另一个名为arg2值为val2。
+
+HTTP, short for Hyper-Text Transport Protocol, is the protocol of web. It regulates devices should work in a special method, called Request/Response Mechanism. First a device send a request, then the other one send a response. The often used methods are `GET` and `POST`.
+
+HTTP，即超文本传输协议，是web访问的协议。协议规定了一种请求响应机制，即设备发送一个请求，另一端返回一个响应。通常使用的方法是`GET`和`POST`。
+
+## Tomcat basics -- directory structure / Tomcat基础 —— 目录结构
+
+Tomcat is written in Java on Linux, so its directory structure obeys the normal structure on linux. 
+
+Tomcat是在linux上写的Java程序，所以目录结构符合Linux命名规范。
+
++ bin: binary executable files. / 二进制可执行文件
++ conf: configuration files. / 配置文件
++ lib: libraries. / 库
++ logs: log files. / 日志文件
++ temp: temporary files. / 临时文件
+
+And others are: / 然后其他的文件夹有：
++ Webapps: web apps. / web应用
+
+Some important files and dirs: / 一些重要的文件和文件夹：
++ ./bin/startup.bat (Windows) & ./bin/startup.sh (Linux) : batch files for Windows cmd & Linux shell, used to start up. / windows的命令行和linux的shell的批处理文件，用于开启。
++ ./bin/shutdown.bat (Windows) & ./bin/shutdown.sh (Linux) : batch files for Windows cmd & Linux shell, used to shut down. / windows的命令行和linux的shell的批处理文件，用于关闭。
++ ./conf/server.xml : 
++ ./WebApps/ROOT/ : 
