@@ -55,5 +55,24 @@ And others are: / 然后其他的文件夹有：
 Some important files and dirs: / 一些重要的文件和文件夹：
 + ./bin/startup.bat (Windows) & ./bin/startup.sh (Linux) : batch files for Windows cmd & Linux shell, used to start up. / windows的命令行和linux的shell的批处理文件，用于开启。
 + ./bin/shutdown.bat (Windows) & ./bin/shutdown.sh (Linux) : batch files for Windows cmd & Linux shell, used to shut down. / windows的命令行和linux的shell的批处理文件，用于关闭。
-+ ./conf/server.xml : 
-+ ./WebApps/ROOT/ : 
++ ./conf/server.xml : the configuration of the server, in which a line says `<connector port="8080" protocol="HTTP/1.1">`, and that is the conf. of port and protocol. / 服务器配置，其中`<connector port="8080" protocol="HTTP/1.1">`一行即为监听的端口及使用的协议。
++ ./WebApps/ROOT/ : the root directory of the "website" localhost:8080.
+
+## Tomcat basics -- startup, access & shutdown / Tomcat基础：启动、访问和关闭
+
+To start up it, use cmd/shell to `cd` to the directory, and then run the startup script. / 启动，使用命令行工具或shell进入tomcat所在的文件夹，然后运行启动脚本。
+
+Windows:
+``` cmd
+DIR> cd apache-tomcat-VERSION
+DIR/apache-tomcat-VERSION> ./bin/startup.bat
+```
+Linux:
+``` shell
+DIR$ cd apache-tomcat-VERSION
+DIR/apache-tomcat-VERSION$ ./bin/startup.sh
+```
+
+After started up, we are supposed not to close the cmd/terminal window, and then it is running. When you enter the URL `http://localhost:8080/` on the browser of the same device, you will see the default index of tomcat. That is what is in the ./Webapps/ROOT by default.
+
+当启动后，不要直接把窗口关掉，这时就已经后台运行了。如果时你在这台机器浏览器输入URL`http://localhost:8080/`，就会看到Tomcat的默认主页面。这就是./Webapps/ROOT下的默认内容。
