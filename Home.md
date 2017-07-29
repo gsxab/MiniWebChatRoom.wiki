@@ -1,4 +1,4 @@
-# Welcome to MiniWebChatRoom wiki! / 欢迎来到黑暗系聊天室的wiki！
+# Welcome to *MiniWebChatRoom* wiki! / 欢迎来到黑暗系聊天室的wiki！
 
 ---
 
@@ -10,9 +10,9 @@ The project *MiniWebChatRoom*, formally named *"黑暗系聊天室"*, which mean
 
 <br/>
 
-The wiki is not only a wiki about how to use the project, but a wiki on how I worked out the project and why I coded like this, that is, a small guide on how to realize your own *MiniWebChatRoom* feature by feature.
+The wiki is not only a wiki about how to use the project, but a wiki on how I worked out the project and why I coded like this, that is, a small guide on how to realize your own *MiniWebChatRoom* feature by feature. Of course JavaSE basic knowledge is required.
 
-这个wiki不仅讲述如何使用这个项目的，还会讲解我是如何一个特性一个特性地做出这个项目的，以及我为什么会用这种方式编码。换句话说，这个wiki也可以理解成关于如何写出你们自己的*黑暗系聊天室*的小教程。
+这个wiki不仅讲述如何使用这个项目的，还会讲解我是如何一个特性一个特性地做出这个项目的，以及我为什么会用这种方式编码。换句话说，这个wiki也可以理解成关于如何写出你们自己的*黑暗系聊天室*的小教程。当然，想跟着做需要一些JavaSE的基础。
 
 ---
 
@@ -48,9 +48,15 @@ If you are offline, you can only connect and communicate with yourself, and that
 
 1. Account system. / 账号系统。(since 0.1.0)
 2. Chatting system. / 聊天系统。(since 0.1.0)
+3. Privilege system. / 权限系统。(since 0.1.0)
 3. Smiley system. / 表情图系统。(since 0.2.0)
 4. Admin HightLight. / 管理员高亮。(since 0.2.0)
 5. Avatar system. / 头像系统。(since 1.1.0)
 
 ---
 
+## TODO's and FIXME's
+
+1. Password encrypting. / 密码加密。
+2. Managing pages for admin and special functions for vip. / 管理员管理界面与vip特权。
+3. other. / 其他。
