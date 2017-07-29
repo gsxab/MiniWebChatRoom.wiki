@@ -1,4 +1,5 @@
-# Welcome to *MiniWebChatRoom* wiki! / 欢迎来到黑暗系聊天室的wiki！
+# Welcome to *MiniWebChatRoom* wiki! 
+# 欢迎来到*黑暗系聊天室*的wiki！
 
 ---
 
