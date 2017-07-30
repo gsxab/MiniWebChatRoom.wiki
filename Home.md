@@ -75,7 +75,7 @@ JDK, or *Java&trade;* Development Kit, is essential for Java developers, so no n
 JDK是Java开发中必备的东西，安装和配置不必多说。注意环境变量`PATH`必须设置好。
 
 <small>
-[hyperlink to Oracle / 链接](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+[](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 </small>
 
 2. Tomcat. / Tomcat。
