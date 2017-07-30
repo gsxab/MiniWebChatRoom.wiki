@@ -19,9 +19,9 @@ The project *MiniWebChatRoom*, formally named *"黑暗系聊天室"*, which mean
 
 <br/>
 
-The wiki is not only a wiki about how to use the project, but a wiki on how I worked out the project and why I coded like this, that is, a small guide on how to realize your own *MiniWebChatRoom* feature by feature. Of course JavaSE basic knowledge is required.
+The wiki is not only a wiki about how to use the project, but a wiki on how I worked out the project and why I coded like this, that is, a small guide on how to realize your own *MiniWebChatRoom* feature by feature. Of course basic knowledge about JavaSE and database is required.
 
-这个wiki不仅讲述如何使用这个项目的，还会讲解我是如何一个特性一个特性地做出这个项目的，以及我为什么会用这种方式编码。换句话说，这个wiki也可以理解成关于如何写出你们自己的*黑暗系聊天室*的小教程。当然，想跟着做需要一些JavaSE的基础。
+这个wiki不仅讲述如何使用这个项目的，还会讲解我是如何一个特性一个特性地做出这个项目的，以及我为什么会用这种方式编码。换句话说，这个wiki也可以理解成关于如何写出你们自己的*黑暗系聊天室*的小教程。当然，想跟着做需要一些JavaSE和数据库的基础。
 
 ---
 
@@ -29,23 +29,40 @@ The wiki is not only a wiki about how to use the project, but a wiki on how I wo
 
 Guide Part / 教程部分
 
-I. Ex Nihilo - from Nothing to Basic Version / 从无到有
- 1. Front-End Pages / 前端页面
- 2. Back-Stage Database / 后台数据库
- 3. Servlet & JSP / Servlet和JSP
-II. Next Work - from V0.1 to V0.3
- 1. Prettification / 美化
- 2. Character Replacing System / 字符替换系统
- 3. Privilege System / 用户特权系统
-III. Stable Version - from V0.3 to V1.0
- 1. Embedded Smiley / 内置表情包
- 2. Message Length Limit / 消息长度限制
- 3. Session or Cookie / 选择session还是Cookie？
-IV. More pictures - from V1.0 to V1.2
- 1. Avatar System / 头像系统
- 2. The Ctrl+Enter Trick / Ctrl+Enter的实现
-V. Stop Twinkling - from V1.2 to V2.0
- 1. Welcome, AJAX! / 欢迎AJAX技术
+<ol type='I'>
+<li>Ex Nihilo - from Nothing to Basic Version / 从无到有</li>
+ <ol>
+ <li>Front-End Pages / 前端页面</li>
+ <li>Back-Stage Database / 后台数据库</li>
+ <li>Servlet & JSP / Servlet和JSP</li>
+ </ol>
+</li>
+<li>Next Work - from V0.1 to V0.3
+ <ol>
+ <li>Prettification / 美化</li>
+ <li>Character Replacing System / 字符替换系统</li>
+ <li>Privilege System / 用户特权系统</li>
+ </ol>
+</li>
+<li>Stable Version - from V0.3 to V1.0
+ <ol>
+ <li>Embedded Smiley / 内置表情包</li>
+ <li>Message Length Limit / 消息长度限制</li>
+ <li>Session or Cookie / 选择session还是Cookie？</li>
+ </ol>
+</li>
+<li>More pictures - from V1.0 to V1.2
+ <ol>
+ <li>Avatar System / 头像系统</li>
+ <li>The Ctrl+Enter Trick / Ctrl+Enter的实现</li>
+ </ol>
+</li>
+<li>Stop Twinkling - from V1.2 to V2.0
+ <ol>
+ <li>Welcome, AJAX! / 欢迎AJAX技术</li>
+ </ol>
+</li>
+</ol>
 
 ---
 
