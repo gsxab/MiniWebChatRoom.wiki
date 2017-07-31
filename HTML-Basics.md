@@ -49,4 +49,8 @@ The set of tags `<h1><h2>...<h6>` stands for heading. Generally speaking, browse
 
 ## Character Entity / 字符实体
 
-(To be finished)
+To avoid the occasion when a &lt; or a &gt; is written as plain text, which we preserved as preserved character, special sequences, called character entities, are used in order to refer to these characters. All character entities begin with an ampersand(&amp;), and end with a semicolon(;).
+One kind of character entity is specified by entity name following number sign(#), like &#60;`&#60;` and &#80;`&#80;`. The other one is using entity name, like &lt;`&lt;`(short for less than), &gt;`&gt;`(greater than), space`&nbsp;`(no-breaking space), and &amp;`&amp;`. The annotation `&nbsp;` is useful for continuous space characters(space, \t, \r, \n) in HTML will be interpreted as one only.
+
+为了避免文本中出现的&lt;和&gt;被浏览器识别为标签，我们将其作为保留字符处理，然后使用字符实体表示。字符实体是以&amp;开始，以分号结束的字符序列。
+字符实体有两类，一类是用井号加编号表示，如&#60;`&#60;`、&#80;`&#80;`，另一类是使用实体的名称，比如&lt;`&lt;`、&gt;`&gt;`、空格`&nbsp;`和&amp;`&amp;`。由于HTML会把连续的空白字符转换成一个空格，所以`&nbsp;`是很有用的表示方法。
