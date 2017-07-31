@@ -1,11 +1,12 @@
 [Home](./)
 <ol type='I'>
-<li>[ExNihilo](./Part-I-ExNihilo)
+<li>
+  <a href="./Part-I-ExNihilo">ExNihilo</a>
   <ol>
-  <li>[Front-End Pages](./Front-End-Pages)
+  <li><a href="./Front-End-Pages">Front-End Pages</a>
     <ol>
-    <li>[Web App Basics](./Web-App-Basics)</li>
-    <li>[HTML Basics](./HTML-basics)</li>
+    <li><a href="./Web-App-Basics">Web App Basics</a></li>
+    <li><a href="./HTML-Basics">HTML Basics</a></li>
     </ol>
   </li>
   </ol>
