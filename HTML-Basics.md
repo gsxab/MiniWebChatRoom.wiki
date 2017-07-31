@@ -47,6 +47,22 @@ The set of tags `<h1><h2>...<h6>` stands for heading. Generally speaking, browse
 
 ---
 
+Now comes the most important items. / 接下来是重点
+
+### input
+
+The tag input manages almost every kind of input, including single-line text box, button, option, checkbox and so on.
+
+#### input type="text"
+
+Basic input box. With a single line.
+
+#### input type=""
+
+
+
+---
+
 ## Character Entity / 字符实体
 
 To avoid the occasion when a &lt; or a &gt; is written as plain text, which we preserved as preserved character, special sequences, called character entities, are used in order to refer to these characters. All character entities begin with an ampersand(&amp;), and end with a semicolon(;).
