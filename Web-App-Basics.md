@@ -36,9 +36,9 @@ HTTP, short for Hyper-Text Transport Protocol, is the protocol of web. It regula
 
 HTTP，即超文本传输协议，是web访问的协议。协议规定了一种请求响应机制，即设备发送一个请求，另一端返回一个响应。通常使用的方法是`GET`和`POST`。
 
-When using the get method, sometimes a string like `?arg1=val1&arg2=val2` is appended, which means to request with two parameters, one named arg1 with value val1 and another arg2 val2.
+When using the GET method, sometimes a string like `?arg1=val1&arg2=val2` is appended, which means to request with two parameters, one named arg1 with value val1 and another arg2 val2.
 
-当使用get方法时，有时URL后面还会接一个形如`?arg1=val1&arg2=val2`的字符串，这表示请求时带参数，一个名为arg1值为val1，另一个名为arg2值为val2。
+当使用GET方法时，有时URL后面还会接一个形如`?arg1=val1&arg2=val2`的字符串，这表示请求时带参数，一个名为arg1值为val1，另一个名为arg2值为val2。
 
 About GET and POST:
 + GET appends data to url, so it is also visible to the browser and other users. History and bookmarks can record the data you send, your browser will cache your data, and the data is also recorded in the history file of the server. On the contrary, POST method send another data separately. So it is less convenient to make bookmarks and history but a little safer to transport data.
@@ -48,14 +48,22 @@ About GET and POST:
  - The url with data can be shared to others.
  and otherwise post is recommended.
 For example, in a login page, `http://xxx.xxx.xx.xx/afterlogin.html?name=abc&password=123` is obviously not expected for it expose password to everyone and can be shared to anyone to login as the account "abc". In this case, we use post.
++ Another standard for choosing GET and POST
+ - GET is a query without side-effect.
+ - POST usually changes the state of something.
+ - Consider POST if it is a query with sensitive data.
 
 关于GET和POST：
-GET在URL末尾添加内容，所以对浏览器和其他用户也可见，浏览器也会对其产生历史记录、书签、缓存，且服务器端会记录这个访问请求数据。相对地，POST采用独立的方式传送数据，所以没这么方便但会安全一些。
-所以以下情况需要使用GET：
-- 你希望这个url可以手动输入
-- 你希望这个带数据的url可以被存为书签、历史
-- 你希望这个带数据的url可以被分享
++ GET在URL末尾添加内容，所以对浏览器和其他用户也可见，浏览器也会对其产生历史记录、书签、缓存，且服务器端会记录这个访问请求数据。相对地，POST采用独立的方式传送数据，所以没这么方便但会安全一些。
++ 所以以下情况需要使用GET：
+ - 你希望这个url可以手动输入
+ - 你希望这个带数据的url可以被存为书签、历史
+ - 你希望这个带数据的url可以被分享
 其他情况下建议使用POST
++ 另一种区分方式：
+ - GET用于类似查询的请求，即只读的请求
+ - POST用于类似改变一些状态的请求
+ - 如果有敏感数据，考虑POST
 
 ## Tomcat basics -- directory structure / Tomcat基础 —— 目录结构
 
