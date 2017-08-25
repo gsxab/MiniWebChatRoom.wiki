@@ -13,7 +13,7 @@ HTML中最常见的标记叫做标签。标签是用尖括号（&lt;&gt;）括�
 
 ### tags -- attributes
 
-Almost all tags have their attributes. Attributes are written in the opening tag, splitting by space as `<h1 style="color:blue">`. Note that the value should be in quote marks(a pair of '(apostrophy) is also OK).
+Almost all tags have their attributes. Attributes are written in the opening tag, splitting by space as `<div id="div1" style="color:blue">`. Note that the value should be in quote marks(a pair of '(apostrophy) is also OK). / 标签的属性，写在开始标签内，用空格分隔，如`<h1 id="div1" style="color:blue">`。注意其值使用了一对引号，一对单引号或一对双引号均可。
 
 ### head and body / head & body
 
@@ -43,11 +43,21 @@ The set of tags `<h1><h2>...<h6>` stands for heading. Generally speaking, browse
 
 ### table: table, tr, th, td
 
-### 
+### ...
 
 ---
 
 Now comes the most important items. / 接下来是重点
+
+### the term 'form' and the tag 'form' / 表单及form标签
+
+A form is a set of inputs to submit. / 表单就是要提交的一组输入。
+
+The tag 'form' is not a tag about layout or style or anything else "visible", but a logical one, which means the tags inside belong to one form. / form标签不是一个跟布局和样式之类的东西，而是看不见摸不着的逻辑上的标签，表示其中的标签属于一个表单。
+
+The tag 'form' has following useful attributes: / form标签有如下重要属性：
++ `action`. An url. It specifies the url which we want to submit data to. / 是一个URL，指定要发送数据的地址
++ `method`. The http request method, usually "get" or "post", default "get". It specifies the method to submit data. / HTTP请求方法，通常是"get"或"post"，默认是"get"，指定提交数据的方法。
 
 ### input
 
@@ -55,11 +65,15 @@ The tag input manages almost every kind of input, including single-line text box
 
 #### input type="text"
 
-Basic input box. With a single line.
+Basic input box. With a single line. / 基础的输入框，只能输入单行内容
 
-#### input type=""
+#### input type="button"
 
+Button. / 按钮
 
+#### input type="submit" & input type="reset"
+
+A button with a default after-click action. A "submit" button has an action submitting the form where it is, and a "reset" button resetting all inputs in the form to empty. / 带有自动的点击后事件的按钮。type="submit"的按钮会提交所在的表单，而"reset"的则会清空这个表单的所有输入。
 
 ---
 
