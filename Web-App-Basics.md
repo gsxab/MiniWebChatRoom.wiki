@@ -32,13 +32,30 @@ URL，即统一资源定位符，顾名思义，用来定位资源。
 + `port`是指定的端口号。如果一个设备上有很多联网的应用，为了避免分不清发来的数据是谁的，数据包会带着一个特定的数字，从1到65535不等，称为端口号，然后数据包会被发送给声明要接收带有那个数字的数据包的程序，称为程序监听某个端口。端口号经常被省略因为协议通常有默认的端口号，比如HTTP协议是80，FTP协议是21，等等。
 + `path`是发送给主机的获得资源所要的路径。
 
+HTTP, short for Hyper-Text Transport Protocol, is the protocol of web. It regulates devices should work in a special method, called Request/Response Mechanism. First a device send a request, then the other one send a response. The often used methods are `GET` and `POST`.
+
+HTTP，即超文本传输协议，是web访问的协议。协议规定了一种请求响应机制，即设备发送一个请求，另一端返回一个响应。通常使用的方法是`GET`和`POST`。
+
 When using the get method, sometimes a string like `?arg1=val1&arg2=val2` is appended, which means to request with two parameters, one named arg1 with value val1 and another arg2 val2.
 
 当使用get方法时，有时URL后面还会接一个形如`?arg1=val1&arg2=val2`的字符串，这表示请求时带参数，一个名为arg1值为val1，另一个名为arg2值为val2。
 
-HTTP, short for Hyper-Text Transport Protocol, is the protocol of web. It regulates devices should work in a special method, called Request/Response Mechanism. First a device send a request, then the other one send a response. The often used methods are `GET` and `POST`.
+About GET and POST:
++ GET appends data to url, so it is also visible to the browser and other users. History and bookmarks can record the data you send, your browser will cache your data, and the data is also recorded in the history file of the server. On the contrary, POST method send another data separately. So it is less convenient to make bookmarks and history but a little safer to transport data.
++ So you should use get when you expect:
+ - The url can be hand input in the address bar.
+ - The url with data can be made bookmarks, in browser history
+ - The url with data can be shared to others.
+ and otherwise post is recommended.
+For example, in a login page, `http://xxx.xxx.xx.xx/afterlogin.html?name=abc&password=123` is obviously not expected for it expose password to everyone and can be shared to anyone to login as the account "abc". In this case, we use post.
 
-HTTP，即超文本传输协议，是web访问的协议。协议规定了一种请求响应机制，即设备发送一个请求，另一端返回一个响应。通常使用的方法是`GET`和`POST`。
+关于GET和POST：
+GET在URL末尾添加内容，所以对浏览器和其他用户也可见，浏览器也会对其产生历史记录、书签、缓存，且服务器端会记录这个访问请求数据。相对地，POST采用独立的方式传送数据，所以没这么方便但会安全一些。
+所以以下情况需要使用GET：
+- 你希望这个url可以手动输入
+- 你希望这个带数据的url可以被存为书签、历史
+- 你希望这个带数据的url可以被分享
+其他情况下建议使用POST
 
 ## Tomcat basics -- directory structure / Tomcat基础 —— 目录结构
 
