@@ -71,9 +71,13 @@ Basic input box. With a single line. / 基础的输入框，只能输入单行�
 
 Button. / 按钮
 
+Attribute "value" is what will be displayed on it. / value属性的内容是会显示的内容。
+
 #### input type="submit" & input type="reset"
 
 A button with a default after-click action. A "submit" button has an action submitting the form where it is, and a "reset" button resetting all inputs in the form to empty. / 带有自动的点击后事件的按钮。type="submit"的按钮会提交所在的表单，而"reset"的则会清空这个表单的所有输入。
+
+The default submit method is to submit all key-value pairs, in which key includes all names of `input` tags, also including some like `select` tags, with attribute `name`, and their corresponding `value`. Inputs without name will be ignored, but an `<input name="abc" type="button" value="123">` with name will be submitted as an attribute `abc` to be `123`. / 默认的提交方式是提交一对对的属性名字和值，属性名字来自所有有名字即`name`属性的`input`标签，也包括`select`标签，而值来自`value`属性。没有`name`属性将被忽略，而`<input name="abc" type="button" value="123">`则会产生一个abc=123的键值对。
 
 ---
 
